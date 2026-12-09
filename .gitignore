@@ -1,0 +1,9 @@
+/dataset/
+/output/
+/server/training_audits/
+/server/training_manifests/
+/server/beta_logs/
+/server/ocr_audits/
+/server/logs/
+**/.env*
+**/.api_token
